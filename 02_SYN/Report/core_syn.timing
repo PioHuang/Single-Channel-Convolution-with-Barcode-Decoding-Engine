@@ -1,0 +1,280 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : core
+Version: U-2022.12
+Date   : Thu Oct 30 17:06:21 2025
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: PEs[0].u_pe/d4_reg[6]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: DP_OP_990_142_4605/R_1011
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  PEs[0].u_pe/d4_reg[6]/CK (DFFRX4)                       0.00       0.50 r
+  PEs[0].u_pe/d4_reg[6]/Q (DFFRX4)                        0.58       1.08 f
+  U9831/Y (XNOR2X4)                                       0.26       1.34 r
+  U6219/Y (INVX8)                                         0.09       1.42 f
+  U7839/Y (NAND2X6)                                       0.10       1.52 r
+  U5975/Y (NAND3X2)                                       0.11       1.62 f
+  U9828/Y (NAND2X2)                                       0.13       1.75 r
+  U6439/Y (NAND2X2)                                       0.10       1.85 f
+  U6671/S (ADDFHX4)                                       0.27       2.13 r
+  U12918/S (ADDFHX4)                                      0.32       2.45 f
+  U8554/Y (OAI21X4)                                       0.17       2.63 r
+  U6491/Y (NAND2X6)                                       0.10       2.73 f
+  U12925/S (ADDFHX4)                                      0.30       3.03 f
+  U13022/CO (ADDFHX4)                                     0.32       3.35 f
+  U13014/S (ADDFHX4)                                      0.33       3.68 r
+  U10816/Y (XOR2X4)                                       0.18       3.86 r
+  U14095/CO (ADDFHX4)                                     0.28       4.14 r
+  U9594/Y (NAND2X6)                                       0.09       4.24 f
+  U4649/Y (NAND2X6)                                       0.10       4.33 r
+  U12358/Y (XOR2X4)                                       0.19       4.53 r
+  U16336/Y (NOR2X8)                                       0.10       4.63 f
+  U11065/Y (CLKINVX4)                                     0.06       4.69 r
+  DP_OP_990_142_4605/R_1011/D (DFFSX4)                    0.00       4.69 r
+  data arrival time                                                  4.69
+
+  clock i_clk (rise edge)                                 4.41       4.41
+  clock network delay (ideal)                             0.50       4.91
+  clock uncertainty                                      -0.10       4.81
+  DP_OP_990_142_4605/R_1011/CK (DFFSX4)                   0.00       4.81 r
+  library setup time                                     -0.12       4.69
+  data required time                                                 4.69
+  --------------------------------------------------------------------------
+  data required time                                                 4.69
+  data arrival time                                                 -4.69
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: R_48 (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: DP_OP_996_144_6884/R_745
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock i_clk (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.50       0.50
+  R_48/CK (DFFRX4)                         0.00       0.50 r
+  R_48/Q (DFFRX4)                          0.52       1.02 f
+  U4685/Y (NOR2X6)                         0.11       1.14 r
+  U14324/Y (INVX6)                         0.25       1.38 f
+  U15895/Y (OA22X4)                        0.28       1.66 f
+  U14346/Y (INVX3)                         0.10       1.76 r
+  U13943/S (ADDFHX2)                       0.41       2.17 f
+  U13990/CO (ADDFHX1)                      0.52       2.69 f
+  U13977/CO (ADDFHX4)                      0.24       2.93 f
+  U13968/CO (ADDFHX4)                      0.22       3.14 f
+  U14027/CO (ADDFHX2)                      0.29       3.43 f
+  U14039/S (ADDFHX2)                       0.30       3.73 f
+  U9294/Y (AOI2BB2X4)                      0.14       3.87 r
+  U7543/Y (NAND2X4)                        0.12       3.99 f
+  U8400/Y (OAI21X4)                        0.14       4.14 r
+  U16092/Y (NAND2X4)                       0.10       4.24 f
+  U7530/Y (NAND2X6)                        0.08       4.32 r
+  U6143/Y (NAND2X6)                        0.08       4.40 f
+  U8007/Y (NAND2X6)                        0.08       4.48 r
+  U4611/Y (NAND2X8)                        0.08       4.56 f
+  U6158/Y (AOI21X4)                        0.11       4.67 r
+  DP_OP_996_144_6884/R_745/D (DFFSX2)      0.00       4.67 r
+  data arrival time                                   4.67
+
+  clock i_clk (rise edge)                  4.41       4.41
+  clock network delay (ideal)              0.50       4.91
+  clock uncertainty                       -0.10       4.81
+  DP_OP_996_144_6884/R_745/CK (DFFSX2)     0.00       4.81 r
+  library setup time                      -0.14       4.67
+  data required time                                  4.67
+  -----------------------------------------------------------
+  data required time                                  4.67
+  data arrival time                                  -4.67
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: weights_reg[8][5]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: R_1180 (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock i_clk (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.50       0.50
+  weights_reg[8][5]/CK (DFFRX4)            0.00       0.50 r
+  weights_reg[8][5]/QN (DFFRX4)            0.40       0.90 r
+  U8342/Y (INVX16)                         0.15       1.05 f
+  U10498/Y (XOR2X4)                        0.13       1.18 r
+  U9368/Y (AND2X8)                         0.20       1.38 r
+  U9366/Y (INVX20)                         0.12       1.50 f
+  U13055/Y (OAI22X4)                       0.22       1.72 r
+  U15439/Y (XOR2X4)                        0.22       1.94 r
+  U12612/S (ADDFHX4)                       0.31       2.24 r
+  U5394/S (ADDFHX2)                        0.28       2.52 f
+  U5926/Y (CLKAND2X6)                      0.15       2.67 f
+  U12749/CO (ADDFHX4)                      0.20       2.87 f
+  U6792/CO (ADDFHX4)                       0.24       3.10 f
+  U12727/CO (ADDFHX4)                      0.33       3.43 f
+  U9001/Y (BUFX8)                          0.16       3.59 f
+  U5077/Y (INVX3)                          0.08       3.67 r
+  U7035/Y (NAND2X4)                        0.09       3.76 f
+  U4929/Y (NAND2X6)                        0.09       3.84 r
+  U4915/Y (NAND2X6)                        0.08       3.92 f
+  U13708/CO (ADDFHX4)                      0.26       4.18 f
+  U6230/Y (NAND2X6)                        0.08       4.26 r
+  U4710/Y (NAND2X8)                        0.11       4.37 f
+  U9503/S (ADDHX4)                         0.16       4.53 r
+  U16060/Y (OR2X8)                         0.13       4.66 r
+  R_1180/D (DFFRX2)                        0.00       4.66 r
+  data arrival time                                   4.66
+
+  clock i_clk (rise edge)                  4.41       4.41
+  clock network delay (ideal)              0.50       4.91
+  clock uncertainty                       -0.10       4.81
+  R_1180/CK (DFFRX2)                       0.00       4.81 r
+  library setup time                      -0.15       4.66
+  data required time                                  4.66
+  -----------------------------------------------------------
+  data required time                                  4.66
+  data arrival time                                  -4.66
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: weights_reg[8][5]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: DP_OP_999_145_3681/R_548_RW_0
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  weights_reg[8][5]/CK (DFFRX4)                           0.00       0.50 r
+  weights_reg[8][5]/QN (DFFRX4)                           0.40       0.90 r
+  U11333/Y (XOR2X4)                                       0.21       1.11 f
+  U8570/Y (INVX8)                                         0.10       1.21 r
+  U11238/Y (BUFX20)                                       0.13       1.33 r
+  U10463/Y (NAND2X8)                                      0.08       1.41 f
+  U11480/Y (BUFX16)                                       0.17       1.58 f
+  U12339/Y (BUFX12)                                       0.15       1.72 f
+  U11508/Y (OAI22X4)                                      0.21       1.94 r
+  U14571/Y (INVX3)                                        0.11       2.05 f
+  U5481/CO (ADDFX2)                                       0.40       2.45 f
+  U5381/CO (ADDFHX2)                                      0.38       2.82 f
+  U11578/CO (ADDFHX4)                                     0.30       3.13 f
+  U5208/Y (OAI2BB1X2)                                     0.13       3.26 r
+  U7589/Y (NAND2X4)                                       0.16       3.42 f
+  U11605/Y (CLKINVX1)                                     0.15       3.57 r
+  U7562/Y (NAND2X2)                                       0.10       3.67 f
+  U12887/Y (OAI2BB1X4)                                    0.17       3.85 f
+  U13633/S (ADDFHX4)                                      0.28       4.13 f
+  U8557/Y (NAND2X6)                                       0.08       4.21 r
+  U4840/Y (NAND2X8)                                       0.10       4.30 f
+  U8782/Y (XOR2X4)                                        0.20       4.51 r
+  U8781/Y (NAND2X6)                                       0.13       4.63 f
+  U8509/Y (CLKINVX6)                                      0.06       4.69 r
+  DP_OP_999_145_3681/R_548_RW_0/D (DFFSX4)                0.00       4.69 r
+  data arrival time                                                  4.69
+
+  clock i_clk (rise edge)                                 4.41       4.41
+  clock network delay (ideal)                             0.50       4.91
+  clock uncertainty                                      -0.10       4.81
+  DP_OP_999_145_3681/R_548_RW_0/CK (DFFSX4)               0.00       4.81 r
+  library setup time                                     -0.12       4.69
+  data required time                                                 4.69
+  --------------------------------------------------------------------------
+  data required time                                                 4.69
+  data arrival time                                                 -4.69
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: R_444 (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: DP_OP_990_142_4605/R_1062
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  R_444/CK (DFFSX4)                                       0.00       0.50 r
+  R_444/Q (DFFSX4)                                        0.44       0.94 f
+  U13044/Y (XNOR2X4)                                      0.19       1.13 f
+  U8732/Y (BUFX12)                                        0.17       1.31 f
+  U11483/Y (BUFX20)                                       0.18       1.48 f
+  U5787/Y (OAI22X2)                                       0.29       1.77 r
+  U10604/S (ADDFHX2)                                      0.39       2.16 f
+  U7725/S (ADDFHX2)                                       0.30       2.47 r
+  U14402/S (ADDFHX4)                                      0.28       2.75 r
+  U14419/S (ADDFHX4)                                      0.33       3.07 r
+  U14424/CO (ADDFHX4)                                     0.28       3.36 r
+  U10671/Y (XOR2X4)                                       0.14       3.50 f
+  U14497/CO (ADDFHX4)                                     0.23       3.72 f
+  U14421/Y (NAND2X6)                                      0.07       3.80 r
+  U5012/Y (NAND2X6)                                       0.09       3.88 f
+  U14426/Y (AND2X8)                                       0.15       4.03 f
+  U14436/CO (ADDHX4)                                      0.17       4.20 f
+  U14635/S (ADDHX4)                                       0.15       4.35 f
+  U6206/Y (AOI2BB2X4)                                     0.19       4.54 r
+  U9429/Y (NAND2X6)                                       0.10       4.64 f
+  U10235/Y (CLKINVX6)                                     0.05       4.69 r
+  DP_OP_990_142_4605/R_1062/D (DFFSX4)                    0.00       4.69 r
+  data arrival time                                                  4.69
+
+  clock i_clk (rise edge)                                 4.41       4.41
+  clock network delay (ideal)                             0.50       4.91
+  clock uncertainty                                      -0.10       4.81
+  DP_OP_990_142_4605/R_1062/CK (DFFSX4)                   0.00       4.81 r
+  library setup time                                     -0.12       4.69
+  data required time                                                 4.69
+  --------------------------------------------------------------------------
+  data required time                                                 4.69
+  data arrival time                                                 -4.69
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

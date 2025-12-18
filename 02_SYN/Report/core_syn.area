@@ -1,0 +1,44 @@
+ 
+****************************************
+Report : area
+Design : core
+Version: U-2022.12
+Date   : Thu Oct 30 17:06:21 2025
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db)
+    sram_512x8 (File: /home/raid7_1/user14/r14060/CVSD/1141_hw3/sram_512x8/sram_512x8_slow_syn.db)
+
+Number of ports:                          121
+Number of nets:                         16032
+Number of cells:                        13812
+Number of combinational cells:          12008
+Number of sequential cells:              1788
+Number of macros/black boxes:               8
+Number of buf/inv:                       1572
+Number of references:                     200
+
+Combinational area:             256081.645977
+Buf/Inv area:                    14288.713253
+Noncombinational area:           66465.090336
+Macro/Black Box area:           247583.093750
+Net Interconnect area:         1695128.616974
+
+Total cell area:                570129.830063
+Total area:                    2265258.447037
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area                Local cell area
+                                  --------------------  ------------------------------------ 
+Hierarchical cell                 Absolute     Percent  Combi-       Noncombi-   Black-
+                                  Total        Total    national     national    boxes        Design
+--------------------------------  -----------  -------  -----------  ----------  -----------  ---------
+core                              570129.8301    100.0  256081.6460  66465.0903  247583.0938  core
+--------------------------------  -----------  -------  -----------  ----------  -----------  ---------
+Total                                                   256081.6460  66465.0903  247583.0938
+
+1
